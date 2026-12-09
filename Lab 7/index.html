@@ -1,0 +1,198 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Personal Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Side Navigation -->
+    <nav class="sidebar">
+        <h2>MyPortfolio</h2>
+
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#gallery">Gallery</a>
+        <a href="#skills">Skills</a>
+        <a href="#contact">Contact</a>
+    </nav>
+
+    <!-- Main Content -->
+    <main>
+
+        <!-- 1. Transparent Image Text -->
+        <section id="home" class="hero">
+            <div class="hero-content">
+                <h1>Welcome to My Portfolio</h1>
+                <p>Discover my journey, skills and creativity.</p>
+                <a href="#about" class="hero-btn">Explore More</a>
+            </div>
+        </section>
+
+
+        <!-- 2. Form on Image -->
+        <section id="contact" class="form-section">
+            <div class="form-container">
+                <h2>Get In Touch</h2>
+                <p>Feel free to contact me!</p>
+
+                <form id="contactForm">
+                    <input type="text" placeholder="Your Name" required>
+
+                    <input type="email" placeholder="Your Email" required>
+
+                    <textarea placeholder="Your Message" rows="4" required></textarea>
+
+                    <button type="submit">Send Message</button>
+                </form>
+            </div>
+        </section>
+
+
+        <!-- 3. About Section -->
+        <section id="about" class="section">
+            <h2>About Me</h2>
+
+            <p>
+                Hello! I am Elysha, a Computer Science student at Universiti Malaysia Terengganu (UMT). 
+                I have an interest in technology, programming, and web development. Throughout my studies,
+                I have been exploring different areas of computing, including Java programming, database management,
+                and website development using HTML, CSS, and JavaScript. I enjoy learning new things, solving problems,
+                and gaining hands-on experience through assignments and projects. Although I am still developing
+                my technical skills, I always look forward to improving myself and discovering new things in the world 
+                of technology. My goal is to become a knowledgeable and skilled individual in the field of Computer Science.
+            </p>
+        </section>
+
+
+        <!-- 4. Automatic Slideshow -->
+        <section id="gallery" class="section">
+            <h2>My Gallery</h2>
+            <p>Here are some pictures that represent my interests.</p>
+
+            <div class="slideshow">
+                <img id="slideImage"
+                src="https://images.unsplash.com/photo-1498050108023-c5249f4df085?w=1000"
+                alt="Gallery Image">
+
+                <div class="slide-caption" id="slideCaption">
+                    Reading and Exploring New Places
+                </div>
+            </div>
+        </section>
+
+
+        <!-- 5. Profile Card -->
+        <section class="section">
+            <h2>My Profile</h2>
+
+            <div class="profile-card">
+                <img src="profilepic.jpg" alt="My Profile">
+
+                <h3>Nur Elysha Atiqah Binti Azhar</h3>
+                <p class="profile-title">University Student</p>
+
+                <p>
+                    Passionate about technology, creativity
+                    and continuous learning.
+                </p>
+
+                <div class="social-icons">
+                    <a href="https://github.com/s80776/S80776_CSF3133_K1" target="_blank">Github</a>
+                    <a href="https://www.linkedin.com/in/nur-elysha-atiqah-azhar-949769297" target="_blank">LinkedIn</a>
+                </div>
+            </div>
+        </section>
+
+
+        <!-- 6. Progress Bar -->
+        <section id="skills" class="section">
+            <h2>My Skills</h2>
+
+            <div class="skill">
+                <p>HTML - 90%</p>
+                <div class="progress">
+                    <div class="progress-bar html">90%</div>
+                </div>
+            </div>
+
+            <div class="skill">
+                <p>CSS - 75%</p>
+                <div class="progress">
+                    <div class="progress-bar css">75%</div>
+                </div>
+            </div>
+
+            <div class="skill">
+                <p>JavaScript - 60%</p>
+                <div class="progress">
+                    <div class="progress-bar javascript">60%</div>
+                </div>
+            </div>
+        </section>
+
+
+        <!-- 7. Collapsible Section -->
+        <section class="section">
+            <h2>Frequently Asked Questions</h2>
+
+            <div class="faq">
+                <button class="faq-question">
+                    What is this website about?
+                    <span>+</span>
+                </button>
+
+                <div class="faq-answer">
+                    <p>
+                        This is my personal portfolio website
+                        where visitors can learn about me,
+                        my skills and interests.
+                    </p>
+                </div>
+            </div>
+
+            <div class="faq">
+                <button class="faq-question">
+                    What are my interests?
+                    <span>+</span>
+                </button>
+
+                <div class="faq-answer">
+                    <p>
+                        I enjoy listening to songs, web design,
+                        reading and exploring new places and cultures.
+                    </p>
+                </div>
+            </div>
+
+            <div class="faq">
+                <button class="faq-question">
+                    How can you contact me?
+                    <span>+</span>
+                </button>
+
+                <div class="faq-answer">
+                    <p>
+                        You can contact me using the contact
+                        form available on this website.
+                    </p>
+                </div>
+            </div>
+        </section>
+
+
+        <!-- Footer -->
+        <footer>
+            <p>&copy; 2026 My Personal Portfolio. All Rights Reserved.</p>
+        </footer>
+
+    </main>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
