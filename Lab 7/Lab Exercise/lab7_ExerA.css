@@ -1,0 +1,287 @@
+/* General page styling */
+* {
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    color: #263238;
+    background-color: #f4f7f5;
+}
+
+/* fixed vertical side navigation */
+.sidebar {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 220px;
+    height: 100vh;
+    padding: 28px 18px;
+    background-color: #174c3c;
+    z-index: 10;
+}
+
+.sidebar h2 {
+    margin: 0 0 30px;
+    color: #ffffff;
+    font-size: 23px;
+}
+
+.sidebar a {
+    display: block;
+    padding: 13px 12px;
+    margin: 8px 0;
+    color: #ffffff;
+    text-decoration: none;
+    border-radius: 6px;
+    transition: background-color 0.3s ease;
+}
+
+.sidebar a:hover {
+    background-color: #2d765d;
+}
+
+/* main content leaves space for the fixed navigation */
+main {
+    margin-left: 220px;
+    min-width: 0;
+}
+
+/* banner image and centred transparent text overlay */
+.banner {
+    position: relative;
+    min-height: 330px;
+    overflow: hidden;
+    background-color: #315d4d;
+}
+
+.banner > img {
+    display: block;
+    width: 100%;
+    height: 330px;
+    object-fit: cover;
+}
+
+.banner-overlay {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    width: min(90%, 700px);
+    padding: 24px;
+    transform: translate(-50%, -50%);
+    color: #ffffff;
+    text-align: center;
+    background-color: rgba(0, 0, 0, 0.55);
+    border-radius: 10px;
+}
+
+.banner-text {
+    margin: 0 0 10px;
+    font-size: clamp(27px, 4vw, 42px);
+}
+
+.banner-overlay p {
+    margin: 0;
+    font-size: 17px;
+}
+
+/* shared section layout */
+.section {
+    padding: 55px 35px;
+    text-align: center;
+}
+
+.section h2 {
+    margin-top: 0;
+    color: #174c3c;
+}
+
+.section-intro {
+    margin: 0 auto 25px;
+    max-width: 650px;
+    line-height: 1.6;
+}
+
+/* automatic slideshow */
+.slideshow {
+    position: relative;
+    max-width: 760px;
+    margin: 0 auto;
+    overflow: hidden;
+    border-radius: 10px;
+    background-color: #183d32;
+    box-shadow: 0 4px 14px rgba(0, 0, 0, 0.15);
+}
+
+.slide {
+    display: none;
+}
+
+.slide img {
+    display: block;
+    width: 100%;
+    height: 340px;
+    object-fit: cover;
+}
+
+.slide-caption {
+    margin: 0;
+    padding: 13px;
+    color: #ffffff;
+    background-color: #174c3c;
+    font-weight: bold;
+}
+
+/* volunteer registration progress bar */
+.registration-section {
+    background-color: #e8f1ec;
+}
+
+.progress-container {
+    width: min(100%, 650px);
+    height: 26px;
+    margin: 25px auto 8px;
+    overflow: hidden;
+    background-color: #d2ddd6;
+    border-radius: 20px;
+}
+
+.progress-bar {
+    width: 0;
+    height: 100%;
+    background-color: #269568;
+    border-radius: 20px;
+    transition: width 0.3s ease;
+}
+
+.progress-text {
+    margin: 8px 0 15px;
+    font-weight: bold;
+}
+
+.full-message {
+    min-height: 22px;
+    color: #b3261e;
+    font-weight: bold;
+}
+
+.progress-buttons button {
+    margin: 5px;
+    padding: 11px 20px;
+    color: #ffffff;
+    background-color: #176346;
+    border: 0;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+.progress-buttons button:hover {
+    background-color: #104832;
+}
+
+.progress-buttons button:disabled {
+    background-color: #929b96;
+    cursor: not-allowed;
+}
+
+.progress-buttons #reset {
+    color: #174c3c;
+    background-color: #ffffff;
+    border: 1px solid #174c3c;
+}
+
+/* independent collapsible FAQ items */
+.faq-section {
+    max-width: 900px;
+    margin: 0 auto;
+}
+
+.faq-item {
+    margin: 12px auto;
+    text-align: left;
+}
+
+.collapsible {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 100%;
+    padding: 16px;
+    color: #ffffff;
+    background-color: #174c3c;
+    border: 0;
+    border-radius: 6px;
+    text-align: left;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+.collapsible:hover {
+    background-color: #2d765d;
+}
+
+.content {
+    display: none;
+    padding: 16px;
+    line-height: 1.6;
+    background-color: #ffffff;
+    border: 1px solid #d7e2db;
+    border-top: 0;
+}
+
+.content.open {
+    display: block;
+}
+
+/* footer */
+footer {
+    padding: 22px;
+    color: #ffffff;
+    background-color: #174c3c;
+    text-align: center;
+}
+
+/* responsive layout for tablets and mobile screens */
+@media screen and (max-width: 768px) {
+    .sidebar {
+        position: relative;
+        width: 100%;
+        height: auto;
+        padding: 12px;
+        text-align: center;
+    }
+
+    .sidebar h2 {
+        margin: 0 0 8px;
+    }
+
+    .sidebar a {
+        display: inline-block;
+        margin: 3px;
+        padding: 9px 10px;
+    }
+
+    main {
+        margin-left: 0;
+    }
+
+    .banner,
+    .banner > img {
+        min-height: 260px;
+        height: 260px;
+    }
+
+    .banner-overlay {
+        padding: 18px;
+    }
+
+    .section {
+        padding: 38px 18px;
+    }
+
+    .slide img {
+        height: 240px;
+    }
+}
